@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Frontend Interview Prep Platform
+
+A comprehensive learning platform for frontend engineers to practice JavaScript function coding questions.
+
+## Features
+
+- **Organized Structure**: Questions are organized into Phases → Modules → Lessons
+- **3 Phases**: Fundamentals, Intermediate, and Advanced
+- **150+ Questions**: Covering JavaScript functions, React hooks, DOM manipulation, and more
+- **Interactive UI**: Code editor, solution viewer, and progress tracking
+- **Dark Mode Support**: Built-in dark mode support
+- **Responsive Design**: Works on all device sizes
+
+## Structure
+
+```
+app/
+├── components/          # Reusable UI components
+│   ├── CodeEditor.js   # Code editor for writing solutions
+│   ├── ModuleCard.js   # Module display component
+│   ├── Navigation.js   # Top navigation bar
+│   ├── PhaseCard.js    # Phase display component
+│   ├── ProgressBar.js  # Progress tracking component
+│   ├── QuestionCard.js # Question card component
+│   └── Solution.js     # Solution viewer component
+├── phase/
+│   └── [phaseId]/      # Dynamic phase pages
+├── question/
+│   └── [questionId]/   # Dynamic question pages
+└── page.js             # Home page
+
+data/
+└── questions.js        # Question data structure
+```
 
 ## Getting Started
 
-First, run the development server:
-
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Question Organization
 
-## Learn More
+### Phase 1: Fundamentals
+- Module 1: Basic Functions
+- Module 2: Function Prototypes
+- Module 3: Array Methods
+- Module 4: Object & Type Utilities
+- Module 5: React Hooks Basics
+- Module 6: Utility Functions
 
-To learn more about Next.js, take a look at the following resources:
+### Phase 2: Intermediate
+- Module 1: Advanced Function Patterns
+- Module 2: Promises & Async
+- Module 3: Advanced React Hooks
+- Module 4: Object & Array Manipulation
+- Module 5: DOM Manipulation
+- Module 6: Advanced Utilities
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Phase 3: Advanced
+- Module 1: Advanced Patterns
+- Module 2: Advanced DOM
+- Module 3: Advanced Data Structures
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Technologies
 
-## Deploy on Vercel
+- **Next.js 16**: React framework with App Router
+- **React 19**: UI library
+- **Tailwind CSS 4**: Styling
+- **JavaScript**: Core language
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Future Enhancements
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Add test runner for solutions
+- [ ] Implement progress tracking with localStorage
+- [ ] Add user authentication
+- [ ] Add solution submissions and validation
+- [ ] Add hints and explanations
+- [ ] Add code syntax highlighting
+- [ ] Add search functionality
+- [ ] Add filtering by difficulty/tags
